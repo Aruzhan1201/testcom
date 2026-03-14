@@ -1,0 +1,16 @@
+export const structuredPlaceholders = {
+  mass_te: "e.g. 2.5",
+  legs: "1-4",
+  safety_factor: "7",
+  material_type: "WIRE ROPE SLING ASSY",
+  safety_standard: "EN 13414-1",
+  useful_length_m: "e.g. 3.2",
+  wire_rope_diameter_mm: "e.g. 16",
+  rope_construction: "e.g. 6x36",
+  rope_type: "e.g. IWRC",
+  steel_grade: "e.g. 1770 N/mm2",
+  fitting_hardware: "e.g. forged master link",
+  end_termination: "e.g. thimble + ferrule",
+  sling_angle_deg: "e.g. 45",
+  additional_marking: "additional stamping/marking",
+};

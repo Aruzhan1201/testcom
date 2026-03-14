@@ -1,0 +1,111 @@
+input:
+{
+  "description": "4 LEG WIRE ROPE SLING ASSY Manufactured in accordance with EN 13414-1 @4 MTR X 26 MM DIA 6X36 IWRC GRADE 1960 GALV WIRE ROPE RHOL.FITTED TO HA36MM QUAD ASSEMBLY. on top c/w  hard eye each end. SWL: 12.9 Te.  O-30Deg. 267 000тг с ндс",
+  "container_mass_kg": 10
+}
+output:
+{
+  "input_container_mass_kg": 10,
+  "safety_factor": 7,
+  "required_capacity_kg": 70,
+  "product_name": "4 LEG WIRE ROPE SLING ASSEMBLY",
+  "original_swl": "12.9 Te",
+  "swl_in_kg": 12900,
+  "is_suitable": true,
+  "components": [
+    {
+      "name": "Wire Rope",
+      "specifications": {
+        "diameter": "26 mm",
+        "construction": "6X36",
+        "core_type": "IWRC",
+        "grade": "1960",
+        "galvanization": "Galvanized",
+        "lay_direction": "RHOL",
+        "length": "4 MTR"
+      }
+    },
+    {
+      "name": "Quad Assembly",
+      "specifications": {
+        "type": "HA36MM",
+        "description": "Quad Assembly"
+      }
+    },
+    {
+      "name": "Hard Eye",
+      "specifications": {
+        "quantity": "2",
+        "location": "Each end",
+        "type": "Hard Eye"
+      }
+    },
+    {
+      "name": "Standard",
+      "specifications": {
+        "standard": "EN 13414-1"
+      }
+    },
+    {
+      "name": "Safety Working Load (SWL)",
+      "specifications": {
+        "value": "12.9 Te",
+        "angle": "O-30Deg"
+      }
+    }
+  ],
+  "pricing": {
+    "amount": 267000,
+    "currency": "KZT",
+    "vat_included": true
+  }
+}
+
+input: {
+  "description": "2 LEG CHAIN SLING ASSY Manufactured in accordance with EN 818-4 @3 MTR X 13 MM DIA GRADE 80 ALLOY CHAIN RHOL. FITTED TO HA26MM TWIN ASSEMBLY on top c/w shortening clutch each leg & grab hook each end. SWL: 8.5 Te. 0-45Deg.",
+  "container_mass_kg": 25
+}
+
+output:
+{
+  "input_container_mass_kg": 25,
+  "safety_factor": 7,
+  "required_capacity_kg": 175,
+  "product_name": "2 LEG CHAIN SLING ASSY",
+  "original_swl": "8.5 Te",
+  "swl_in_kg": 8500,
+  "is_suitable": true,
+  "components": [
+    {
+      "name": "Alloy Chain",
+      "specifications": {
+        "material": "GRADE 80 ALLOY",
+        "diameter": "13 MM",
+        "length": "3 MTR",
+        "standard": "EN 818-4"
+      }
+    },
+    {
+      "name": "Twin Assembly",
+      "specifications": {
+        "type": "HA26MM",
+        "position": "top"
+      }
+    },
+    {
+      "name": "Shortening Clutch",
+      "specifications": {
+        "quantity": "2",
+        "location": "each leg"
+      }
+    },
+    {
+      "name": "Grab Hook",
+      "specifications": {
+        "quantity": "2",
+        "location": "each end"
+      }
+    }
+  ],
+  "pricing": null
+}

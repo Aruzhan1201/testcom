@@ -1,0 +1,9 @@
+node_modules/
+frontend/dist/
+backend/.pytest_cache/
+frontend/.vitest/
+frontend/playwright-report/
+frontend/test-results/
+**/__pycache__/
+*.pyc
+.env

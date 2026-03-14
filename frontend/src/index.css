@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ffffff;
+  --fg: #000000;
+  --gray-100: #f2f2f2;
+  --gray-300: #d4d4d4;
+  --gray-500: #808080;
+}
+
+* {
+  border-radius: 0 !important;
+  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  color: var(--fg);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+input,
+textarea,
+select,
+button {
+  font-size: 11px;
+}
+
+svg text {
+  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+}
